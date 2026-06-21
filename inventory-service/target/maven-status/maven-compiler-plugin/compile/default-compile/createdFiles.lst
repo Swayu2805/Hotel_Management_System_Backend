@@ -1,0 +1,7 @@
+com\hotel\inventoryservice\InventoryServiceApplication.class
+com\hotel\inventoryservice\dto\InventoryDTO.class
+com\hotel\inventoryservice\service\InventoryService.class
+com\hotel\inventoryservice\controller\InventoryController.class
+com\hotel\inventoryservice\dto\InventoryUpdateRequest.class
+com\hotel\inventoryservice\entity\Inventory.class
+com\hotel\inventoryservice\repository\InventoryRepository.class

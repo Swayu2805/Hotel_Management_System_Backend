@@ -1,0 +1,8 @@
+com\hotel\hotelservice\entity\Room.class
+com\hotel\hotelservice\repository\HotelRepository.class
+com\hotel\hotelservice\controller\HotelController.class
+com\hotel\hotelservice\dto\HotelDTO.class
+com\hotel\hotelservice\entity\Hotel.class
+com\hotel\hotelservice\HotelServiceApplication.class
+com\hotel\hotelservice\repository\RoomRepository.class
+com\hotel\hotelservice\service\HotelService.class

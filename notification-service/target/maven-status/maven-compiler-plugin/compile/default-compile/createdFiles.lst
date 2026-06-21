@@ -1,0 +1,9 @@
+com\hotel\notificationservice\entity\Notification.class
+com\hotel\notificationservice\repository\NotificationRepository.class
+com\hotel\notificationservice\entity\NotificationType.class
+com\hotel\notificationservice\service\NotificationService.class
+com\hotel\notificationservice\controller\NotificationController.class
+com\hotel\notificationservice\entity\NotificationStatus.class
+com\hotel\notificationservice\dto\NotificationResponse.class
+com\hotel\notificationservice\NotificationServiceApplication.class
+com\hotel\notificationservice\dto\NotificationRequest.class

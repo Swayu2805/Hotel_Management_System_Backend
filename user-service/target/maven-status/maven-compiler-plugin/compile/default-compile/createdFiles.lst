@@ -1,0 +1,15 @@
+com\hotel\userservice\security\JwtAuthFilter.class
+com\hotel\userservice\repository\UserRepository.class
+com\hotel\userservice\UserServiceApplication.class
+com\hotel\userservice\entity\User$UserBuilder.class
+com\hotel\userservice\security\SecurityConfig.class
+com\hotel\userservice\entity\Role.class
+com\hotel\userservice\security\JwtService.class
+com\hotel\userservice\controller\UserController.class
+com\hotel\userservice\entity\User.class
+com\hotel\userservice\services\UserService.class
+com\hotel\userservice\dto\AuthResponse.class
+com\hotel\userservice\dto\AuthResponse$AuthResponseBuilder.class
+com\hotel\userservice\controller\AuthController.class
+com\hotel\userservice\dto\RegisterRequest.class
+com\hotel\userservice\dto\LoginRequest.class
